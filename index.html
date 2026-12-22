@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>神戸 車で休憩マップ</title>
+<meta name="description" content="神戸で車を停めて休憩できる場所を探す地図">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="title-row">
+    <h1>神戸 車で休憩マップ</h1>
+    <span id="count" role="status"></span>
+  </div>
+  <div class="filters" role="group" aria-label="絞り込み">
+    <button type="button" data-key="無料駐車" aria-pressed="false">無料駐車</button>
+    <button type="button" data-key="トイレ" aria-pressed="false">トイレあり</button>
+    <button type="button" data-key="電源" aria-pressed="false">電源あり</button>
+    <button type="button" data-key="WiFi" aria-pressed="false">Wi-Fiあり</button>
+  </div>
+  <p id="sample-note" hidden>見本を表示中です。実在の場所ではありません。</p>
+</header>
+<main>
+  <div id="map" aria-label="地図"></div>
+  <p id="message" role="alert" hidden></p>
+  <button type="button" id="locate">現在地</button>
+  <section id="sheet" aria-label="場所の詳細" hidden>
+    <button type="button" id="close" aria-label="閉じる">×</button>
+    <span id="status"></span>
+    <h2 id="name" tabindex="-1"></h2>
+    <dl id="details"></dl>
+    <p class="caution">条件は変わることがあります。停める前に現地の案内を確認してください。</p>
+  </section>
+</main>
+<script src="leaflet/leaflet.js"></script>
+<script src="places.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
