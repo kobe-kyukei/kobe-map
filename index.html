@@ -26,6 +26,7 @@
 <main>
   <div id="map" aria-label="地図"></div>
   <p id="message" role="alert" hidden></p>
+  <a class="form-link" id="suggest" hidden href="FORM_URL" target="_blank" rel="noopener">+ 場所を教える</a>
   <button type="button" id="locate">現在地</button>
   <section id="sheet" aria-label="場所の詳細" hidden>
     <button type="button" id="close" aria-label="閉じる">×</button>
@@ -33,6 +34,7 @@
     <h2 id="name" tabindex="-1"></h2>
     <dl id="details"></dl>
     <p class="caution">条件は変わることがあります。停める前に現地の案内を確認してください。</p>
+    <a class="form-link" id="report" hidden href="FORM_URL" target="_blank" rel="noopener">情報が違うときは教えてください</a>
   </section>
 </main>
 <script src="leaflet/leaflet.js"></script>
